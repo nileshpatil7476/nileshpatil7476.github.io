@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import portfolio from "./data/portfolio.json";
 import AboutPage from "./pages/AboutPage.jsx";
 import EducationPage from "./pages/EducationPage.jsx";
@@ -23,10 +23,19 @@ const navigation = [
 ];
 
 function Navigation({ page }) {
+  const [menuOpen, setMenuOpen] = useState(false);
   return <nav id="sidebar" style={{ backgroundColor: "#182153" }}>
     <div><div className="p-4">
       <img src={portfolio.profile.photo} className="topbar-profile-photo" alt={portfolio.profile.name} />
       <h1><a href="#/about" className="logo">{portfolio.profile.shortName} <span>{portfolio.profile.headline}</span></a></h1>
+      <div className="mobile-page-selector">
+        <button type="button" className="mobile-page-selector-button" aria-label={menuOpen ? "Close page menu" : "Open page menu"} aria-expanded={menuOpen} aria-controls="mobile-page-menu" onClick={() => setMenuOpen((open) => !open)}>
+          <i className="fa fa-bars" aria-hidden="true" />
+        </button>
+        {menuOpen && <div id="mobile-page-menu" className="mobile-page-menu">
+          {navigation.map((item) => <a key={item.id} href={item.href} aria-current={page === item.id ? "page" : undefined} onClick={() => setMenuOpen(false)}>{item.label}</a>)}
+        </div>}
+      </div>
       <div className="nav_menu_portfolio"><ul className="list-unstyled components mb-5">
         {navigation.map((item) => <li key={item.id} className={page === item.id ? "active" : ""}>
           <a href={item.href} aria-current={page === item.id ? "page" : undefined}>

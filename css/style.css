@@ -9016,3 +9016,212 @@ a[data-toggle="collapse"] {
 .portfolio-footer a:focus-visible {
   color: #44bef1;
 }
+
+.mobile-page-selector {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  #sidebar > div,
+  #sidebar.active > div {
+    height: 128px;
+    min-height: 128px;
+    padding: 4px 12px;
+  }
+
+  #sidebar > div > .p-4,
+  #sidebar.active > div > .p-4 {
+    height: 128px;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 78px;
+    grid-template-rows: 58px 54px;
+    align-content: center;
+    gap: 4px 10px;
+    overflow: visible;
+    position: relative;
+  }
+
+  #sidebar .topbar-profile-photo {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  #sidebar h1,
+  #sidebar.active h1 {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    font-size: 17px;
+    line-height: 1.1;
+    white-space: normal;
+  }
+
+  #sidebar h1 .logo span {
+    display: block;
+    overflow: hidden;
+    font-size: 10px;
+    line-height: 1.15;
+    text-overflow: ellipsis;
+    white-space: normal;
+  }
+
+  #sidebar .mobile-page-selector {
+    display: block;
+    position: relative;
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    align-self: center;
+  }
+
+  #sidebar .mobile-page-selector-button {
+    width: 44px;
+    min-width: 44px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid #fff;
+    border-radius: 6px;
+    background: #fff;
+    color: #182153;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  #sidebar .mobile-page-selector-button:focus-visible {
+    outline: 2px solid #44bef1;
+    outline-offset: 2px;
+  }
+
+  #sidebar .mobile-page-menu {
+    position: absolute;
+    top: 46px;
+    right: 0;
+    z-index: 1300;
+    width: min(220px, calc(100vw - 24px));
+    max-height: calc(100vh - 150px);
+    overflow-y: auto;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    background: #182153;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+  }
+
+  #sidebar .mobile-page-menu a {
+    display: block;
+    padding: 10px 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  #sidebar .mobile-page-menu a:hover,
+  #sidebar .mobile-page-menu a[aria-current="page"] {
+    background: #3445b4;
+    color: #fff;
+  }
+
+  #sidebar .nav_menu_portfolio,
+  #sidebar.active .nav_menu_portfolio {
+    display: none;
+  }
+
+  #sidebar ul.components,
+  #sidebar.active ul.components {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0 14px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  #sidebar ul li {
+    flex: 0 0 auto;
+  }
+
+  #sidebar ul li a,
+  #sidebar.active ul li a {
+    padding: 8px 0;
+    font-size: 12px;
+  }
+
+  #content {
+    height: calc(100vh - 184px);
+    margin-top: 128px;
+  }
+
+  #content .section-content-scroll {
+    padding: 0 12px 20px;
+  }
+
+  .flex-container1 {
+    width: 100%;
+    min-height: 0;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutme_left,
+  .aboutme_right {
+    width: 100%;
+    flex: 0 0 auto;
+    text-align: center;
+  }
+
+  #mypic {
+    width: auto;
+    height: 210px;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .intro_css {
+    width: 100%;
+  }
+
+  .project-div {
+    width: 100%;
+  }
+
+  .certi-flex,
+  .cod-flex {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .certi-box {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 0 16px;
+  }
+
+  .certi-box img {
+    width: 100%;
+    height: auto;
+  }
+
+  .skills-inner,
+  .skills-inner-languages {
+    width: 100% !important;
+    margin: 8px 0;
+  }
+
+  #contact_inner_right {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  #content .section-content-scroll ul {
+    line-height: 1.6;
+    text-align: left;
+  }
+}
