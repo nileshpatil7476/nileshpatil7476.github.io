@@ -1,0 +1,145 @@
+{
+  "profile": {
+    "name": "Nilesh Govind Patil",
+    "shortName": "Nilesh Patil",
+    "headline": "Senior Software Engineer | .NET Full Stack | AI-Assisted Engineering",
+    "email": "nileshpatil7476@gmail.com",
+    "phone": "+91 7588271122",
+    "location": "Kolhapur, Maharashtra",
+    "photo": "/assets/images/nilesh.jpg",
+    "resume": "https://drive.google.com/file/d/1eKRu3JL5KPjQG4Hmin7VGYmsYtTcXBwt/view?usp=drive_link",
+    "summary": "Senior Software Engineer with 7+ years of experience building enterprise web and desktop applications using C#, .NET, ASP.NET Core, Angular, SQL Server and Azure. Experienced in secure REST APIs, third-party platform integrations, asynchronous processing, CI/CD and production performance optimization. Hands-on with AI-assisted development tools including Claude Code, GitHub Copilot and GitLab Duo. Built personal GenAI applications using LLM APIs, Microsoft.Extensions.AI, retrieval-augmented generation (RAG), vector embeddings and prompt engineering.",
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/patilnileshgovind/",
+      "github": "https://github.com/nileshpatil7476"
+    }
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (Computer Science)",
+      "institution": "Sant Gajanan Maharaj College of Engineering",
+      "university": "Shivaji University",
+      "location": "Kolhapur",
+      "period": "2016-2019",
+      "field": "Computer Science and Engineering",
+      "score": "66.83%"
+    },
+    {
+      "degree": "Diploma (Electrical Engineering)",
+      "institution": "Government Polytechnic, Malvan",
+      "period": "2010-2014",
+      "field": "Electrical Engineering",
+      "score": "60.00%"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer (SDE-III)",
+      "company": "Trek Bicycle",
+      "period": "05/2025 - 10/2026",
+      "responsibilities": [
+        "Led end-to-end performance tuning, reducing execution from over 15 minutes to 45 seconds.",
+        "Reviewed pull requests and proposed Azure Queues-based asynchronous invoice updates.",
+        "Integrated Fiskaly, Facturama and Billit tax/e-invoicing systems for country compliance.",
+        "Built invoice processing with Azure Blob Storage and Azure Queues; optimized a SQL procedure from 4 minutes to 30 seconds.",
+        "Built .NET and Angular features for 5,000+ vendors and maintained a WPF/C# application.",
+        "Contributed to CI/CD and Git workflows and used Claude AI for code analysis and debugging."
+      ],
+      "technologies": ["C#", ".NET", "WPF", "Angular", "SQL Server", "Azure Blob Storage", "Azure Queues", "REST APIs", "Git", "CI/CD"],
+      "achievements": [
+        "Reduced application execution from 15+ minutes to 45 seconds.",
+        "Reduced a stored procedure from 4 minutes to 30 seconds.",
+        "Integrated three tax and e-invoicing systems."
+      ]
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "Mphasis",
+      "location": "Hyderabad, India",
+      "period": "01/2025 - 04/2025",
+      "responsibilities": [
+        "Completed onboarding on Mphasis's technology stack and development methodologies.",
+        "Collaborated with teams on project workflows, business requirements and technical discussions."
+      ]
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "Iris Software Pvt. Ltd.",
+      "location": "Noida, India",
+      "period": "10/2021 - 01/2025",
+      "responsibilities": [
+        "Designed secure ASP.NET Core APIs with JWT/OAuth2 and Swagger/OpenAPI documentation.",
+        "Contributed to PNP Tool, NACB Workspace and BCRG using Angular, ASP.NET Core and PL/SQL.",
+        "Built five Angular dashboards and migration scripts for one million records.",
+        "Rewrote PL/SQL procedures, reducing batch time from 5 minutes to about 25 seconds."
+      ],
+      "achievements": [
+        "Improved backend API performance by 25%.",
+        "Recognized for outstanding performance in December 2021 and September 2022."
+      ]
+    },
+    {
+      "role": "Jr Software Developer",
+      "company": "Just Compile LLP",
+      "location": "Mumbai, India",
+      "period": "07/2019 - 04/2021",
+      "responsibilities": [
+        "Developed high-volume web applications using .NET, Web Forms and SQL.",
+        "Automated requisition and data extraction processes, improving efficiency by 30%.",
+        "Provided daily client technical support and troubleshooting."
+      ],
+      "achievements": ["Reduced system downtime by 20% through streamlined client data processes."]
+    }
+  ],
+  "projects": [
+    {
+      "title": "JobAgent – AI Job Application Assistant",
+      "description": "Built a .NET 9 application using the Claude API through Microsoft.Extensions.AI to evaluate job postings against candidate profiles and preferences. Implemented schema-validated structured JSON responses with automatic repair retry for invalid output, and designed the application for future agent and job-source extensions.",
+      "technologies": ["C#", ".NET 9", "Claude API", "Microsoft.Extensions.AI", "JSON Schema"]
+    },
+    {
+      "title": "GenAI-Powered Bike Repair Assistant Chatbot",
+      "description": "Developed a conversational bicycle troubleshooting assistant using ASP.NET Core Web API and a Generative AI model. Implemented a RAG pipeline with vector embeddings stored in SQL to retrieve relevant maintenance content and ground responses. Deployed on MonsterASP.NET with Cloudflare.",
+      "technologies": ["C#", "ASP.NET Core Web API", "LLM API", "RAG", "SQL vector search", "Cloudflare"]
+    }
+  ],
+  "skills": [
+    "Secure REST API Design",
+    "AI-Assisted Engineering",
+    "LLM Integration, RAG & Vector Embeddings",
+    "Azure Blob Storage & Queues",
+    "Third-party Tax / E-invoicing Integrations",
+    "Performance Tuning & Query Optimization",
+    "CI/CD, Azure DevOps & Jenkins",
+    "NUnit & Integration Testing",
+    "Agile / Scrum & Code Reviews",
+    "C#",
+    ".NET / .NET 9",
+    "ASP.NET Core / MVC",
+    "Entity Framework / LINQ",
+    "WPF",
+    "Angular",
+    "TypeScript / JavaScript",
+    "HTML5 / CSS3 / Bootstrap",
+    "SQL Server / T-SQL",
+    "MySQL / PL/SQL",
+    "Claude Code / GitHub Copilot / GitLab Duo",
+    "Microsoft.Extensions.AI / Claude API",
+    "JWT / OAuth2 / Swagger"
+  ],
+  "achievements": [
+    "Recognized for outstanding performance at Iris Software in December 2021 and September 2022."
+  ],
+  "certificates": [
+    { "title": "Problem Solving - Hackerrank", "image": "problemsolvingbasic.png", "url": "https://www.hackerrank.com/certificates/0a98aea17839" },
+    { "title": "Hackerrank - SQL", "image": "sql_basic_certificate.png", "url": "https://www.hackerrank.com/certificates/af85c6dfe215" },
+    { "title": "JavaScript - Cutshort", "image": "javascript.webp", "url": "https://cutshort.io/certificate/109600" },
+    { "title": "Algorithm - Cutshort", "image": "algorithm.webp", "url": "https://cutshort.io/certificate/98305" },
+    { "title": "C# - Cutshort", "image": "cSharp.webp", "url": "https://cutshort.io/certificate/98307" },
+    { "title": "Angular (2+) - Cutshort", "image": "angular2+.webp", "url": "https://cutshort.io/certificate/112607" }
+  ],
+  "codingProfiles": [
+    { "name": "HackerRank", "detail": "Gold Level", "image": "/assets/logo/hackerrank.png", "url": "https://www.hackerrank.com/profile/nileshpatil7476" },
+    { "name": "LeetCode", "detail": "", "image": "/assets/logo/leetcode.png", "url": "https://leetcode.com/u/nileshpatil7476/" }
+  ]
+}
